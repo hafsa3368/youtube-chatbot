@@ -101,3 +101,4 @@ youtube-chatbot-rag/
 
 **Hafsa** — MPhil Data Science | NLP & AI Engineer  
 🔗 [LinkedIn](https://linkedin.com/in/hafsa904) | 🐙 [GitHub](https://github.com/hafsa3368)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/https://colab.research.google.com/drive/1XbbZpmUC84eTeDpbkN_35GLjMnCJgY3a)
